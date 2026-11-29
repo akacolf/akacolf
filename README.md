@@ -1,12 +1,6 @@
-<div align="center">
-
 # Hi, I'm Khalid!
 
-**AI & Full-Stack Engineer · Ex. Founder & Lead Engineer at Anaxonic**
-
-I build and ship AI-powered software, agentic workflows, developer tools, and Web3 applications.
-
-</div>
+I'm an AI & Full-Stack Engineer and was the founder and lead engineer of Anaxonic. I build and ship AI-powered software, agentic workflows, developer tools, and Web3 applications.
 
 ---
 
