@@ -45,7 +45,7 @@ Tooling         Git · Linux · Vercel · Cursor · Claude Code · Codex · Line
 
 ### GitHub Activity
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akacolf&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=a3e635&icon_color=a3e635&text_color=d4d4d8" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akacolf&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=a3e635&text_color=d4d4d8" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=akacolf&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=a3e635&icon_color=a3e635&text_color=d4d4d8" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akacolf&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=a3e635&text_color=d4d4d8" alt="Top Languages" />
 
 </div>
