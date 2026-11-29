@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi I'm Khalid!
+# Hi, I'm Khalid!
 
 **AI & Full-Stack Engineer · Ex. Founder & Lead Engineer at Anaxonic**
 
@@ -14,7 +14,7 @@ I build and ship AI-powered software, agentic workflows, developer tools, and We
 
 - **Builder & Founder** — Led product architecture and engineering at **Anaxonic**, shipping consumer software scaled to **3,000+ active users**.
 - **Systems-First** — Studying **B.Sc. Electrical & Electronics Engineering** at the University of Gaziantep, bridging hardware fundamentals (C++, embedded systems, linear algebra) with modern AI & full-stack engineering.
-- **Hackathons & Community** — STON.fi Hackathon Cohort 1 & 2 builder, Teknofest 2026 Blockchain finalist track, 1st & 3rd place at Hasan Kalyoncu University CTF 3 & 4, and Head of Software at GAUN Blockchain Community.
+- **Hackathons & Community** — STON.fi Hackathon Cohort 1 & 2 builder, Teknofest 2026 Blockchain Qualifier track, 1st & 3rd place at Hasan Kalyoncu University CTF 3 & 4, and Head of Software at GAUN Blockchain Community.
 
 ---
 
