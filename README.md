@@ -4,7 +4,7 @@
 
 **AI & Full-Stack Engineer · Ex. Founder & Lead Engineer at Anaxonic**
 
-Building and shipping AI-powered software, agentic workflows, developer tools, and Web3 applications.
+I build and ship AI-powered software, agentic workflows, developer tools, and Web3 applications.
 
 </div>
 
