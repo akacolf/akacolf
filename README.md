@@ -1,22 +1,18 @@
 <div align="center">
 
-# Khalid Al Shareef <img src="https://img.shields.io/badge/-@akacolf-171717?style=flat-square&labelColor=a3e635&color=171717" alt="@akacolf" />
+# Hi I'm Khalid!
 
-**AI & Full-Stack Engineer · Founder & Lead Engineer at Anaxonic**
+**AI & Full-Stack Engineer · Ex. Founder & Lead Engineer at Anaxonic**
 
 Building and shipping AI-powered software, agentic workflows, developer tools, and Web3 applications.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-colf-171717?style=for-the-badge&logo=linkedin&logoColor=a3e635)](https://www.linkedin.com/in/colf/)
-[![X](https://img.shields.io/badge/X-@akacolf-171717?style=for-the-badge&logo=x&logoColor=a3e635)](https://x.com/akacolf)
-[![Email](https://img.shields.io/badge/Email-khalidthenoble@gmail.com-171717?style=for-the-badge&logo=gmail&logoColor=a3e635)](mailto:khalidthenoble@gmail.com)
 
 </div>
 
 ---
 
-### About
+### About me
 
-- **Builder & Founder** — Led product architecture and engineering at **Anaxonic**, shipping consumer software scaled to **3,000+ active users** and backed by an official **STON.fi** ecosystem grant.
+- **Builder & Founder** — Led product architecture and engineering at **Anaxonic**, shipping consumer software scaled to **3,000+ active users**.
 - **Systems-First** — Studying **B.Sc. Electrical & Electronics Engineering** at the University of Gaziantep, bridging hardware fundamentals (C++, embedded systems, linear algebra) with modern AI & full-stack engineering.
 - **Hackathons & Community** — STON.fi Hackathon Cohort 1 & 2 builder, Teknofest 2026 Blockchain finalist track, 1st & 3rd place at Hasan Kalyoncu University CTF 3 & 4, and Head of Software at GAUN Blockchain Community.
 
@@ -36,11 +32,11 @@ Building and shipping AI-powered software, agentic workflows, developer tools, a
 ### Tech Stack
 
 ```text
-Languages    TypeScript · JavaScript · Python · C++ · Rust · Solidity · Assembly
-Web & Mobile Next.js · React · Tailwind CSS · React Native · Expo
-AI & Agents  PyTorch · Google Gemini API · LLMs · MCP · Agentic Workflows · n8n
-Web3         TON Blockchain · Ethereum / Sepolia · Hardhat · OpenZeppelin · Web3.py
-Tooling      Git · Linux · Vercel · Cursor · Claude Code · Codex · Linear
+Languages       TypeScript · JavaScript · Python · C++ · Rust · Solidity · Assembly
+Web & Mobile    Next.js · React · Tailwind CSS · React Native · Expo
+AI & Agents     PyTorch · Google Gemini API · LLMs · MCP · Agentic Workflows · n8n
+Web3            TON Blockchain · Ethereum / Sepolia · Hardhat · OpenZeppelin · Web3.py
+Tooling         Git · Linux · Vercel · Cursor · Claude Code · Codex · Linear
 ```
 
 ---
