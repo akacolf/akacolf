@@ -23,6 +23,35 @@ I'm an AI & Full-Stack Engineer and was the founder and lead engineer of Anaxoni
 
 ---
 
+### Open Source Contributions
+
+<a href="https://github.com/taskdeskdev/taskdesk"><img align="right" width="400" src="https://github-stats-extended.vercel.app/api/pin/?username=taskdeskdev&repo=taskdesk&hide_border=true&bg_color=0a0a0a&title_color=a3e635&icon_color=a3e635&text_color=d4d4d8" alt="taskdeskdev/taskdesk" /></a>
+
+**[Taskdesk](https://github.com/taskdeskdev/taskdesk)**: self-hosted background AI agents that work until a task is done, with web, desktop and phone apps.
+
+<a href="https://github.com/taskdeskdev/taskdesk/pulls?q=is%3Apr+author%3Aakacolf+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Ataskdeskdev%2Ftaskdesk%20is%3Apr%20is%3Amerged%20author%3Aakacolf&label=merged%20PRs&color=a3e635&labelColor=18181b&style=flat-square" alt="Merged PRs" /></a>
+
+Server, web, Electron, iOS, Android and the CLI kit: features, security hardening and release tooling.
+
+<br clear="right" />
+
+```diff
+$ git log --author=akacolf --oneline   # taskdeskdev/taskdesk, highlights
+
++ #1083  webhooks     per-person incoming webhooks that start or reply to agent tasks
++ #1304  network      network-only share links for local ports over the mesh
++ #1174  network      SSH over the mesh + harden.sh --lockdown in mesh mode
++ #1292  release      three-OS desktop smoke workflow and release test matrix
++ #1082  release      hotfix releases from release/X.Y without touching edge
++ #1295  mobile       automated phone-app connection tests (pairing, retries, push tap)
++ #1199  passwords    guided split of banking & cards into a protected vault
++ #3551  agent loop   CLAUDE.md @imports load like in Claude Code
+! #2443  security     connector gateway grant headers accepted on loopback only
+! #2488  security     password import blocks symlinked paths on macOS, Linux, Windows
+```
+
+---
+
 ### Tech Stack
 
 ```text
